@@ -1,0 +1,48 @@
+State Name,County Name,AQI,Latitude,Longitude,Pollutant Name,Color
+Texas,Bell,93,31.088002,-97.679734,Nitric oxide (NO),Yellow
+Texas,Bexar,279,29.51509,-98.620166,Nitric oxide (NO),Purple
+Texas,Bexar,279,29.275381,-98.311692,Sulfur dioxide,Purple
+Texas,Bexar,279,29.529432,-98.391403,Carbon monoxide,Purple
+Texas,Brazoria,136,29.520443,-95.392509,Nitric oxide (NO),Orange
+Texas,Brazoria,136,28.964394,-95.354974,Sulfur dioxide,Orange
+Texas,Collin,126,33.144662,-96.828809,Lead (TSP) LC,Orange
+Texas,Dallas,172,32.820061,-96.860117,Carbon monoxide,Red
+Texas,Dallas,172,32.820061,-96.860117,Sulfur dioxide,Red
+Texas,Dallas,172,32.820061,-96.860117,Nitric oxide (NO),Red
+Texas,Denton,133,33.219069,-97.196284,Nitric oxide (NO),Orange
+Texas,Ellis,93,32.175417,-96.870189,Nitric oxide (NO),Yellow
+Texas,El Paso,154,31.765685,-106.455227,Carbon monoxide,Red
+Texas,El Paso,154,31.765685,-106.455227,Sulfur dioxide,Red
+Texas,El Paso,154,31.765685,-106.455227,Nitric oxide (NO),Red
+Texas,Galveston,133,29.385234,-94.93152,Sulfur dioxide,Orange
+Texas,Galveston,133,29.254474,-94.861289,Nitric oxide (NO),Orange
+Texas,Gregg,93,32.378696,-94.711813,Sulfur dioxide,Yellow
+Texas,Gregg,93,32.378696,-94.711813,Nitric oxide (NO),Yellow
+Texas,Harris,205,29.901036,-95.326137,Nitric oxide (NO),Purple
+Texas,Harris,205,29.623889,-95.474167,Sulfur dioxide,Purple
+Texas,Harris,205,29.733726,-95.257593,Carbon monoxide,Purple
+Texas,Harrison,111,32.669001,-94.167468,Nitric oxide (NO),Orange
+Texas,Harrison,111,32.470228,-94.481595,Sulfur dioxide,Orange
+Texas,Hunt,119,33.153088,-96.115572,Nitric oxide (NO),Orange
+Texas,Jefferson,122,30.036422,-94.071061,Sulfur dioxide,Orange
+Texas,Jefferson,122,30.036422,-94.071061,Nitric oxide (NO),Orange
+Texas,Karnes,29,28.88044,-97.888065,Nitric oxide (NO),Green
+Texas,Kaufman,157,32.564968,-96.317687,Sulfur dioxide,Red
+Texas,Kaufman,157,32.564968,-96.317687,Nitric oxide (NO),Red
+Texas,McLennan,114,31.653086,-97.070704,Carbon monoxide,Orange
+Texas,McLennan,114,31.653086,-97.070704,Sulfur dioxide,Orange
+Texas,Montgomery,122,30.350302,-95.425128,Nitric oxide (NO),Orange
+Texas,Navarro,80,32.031934,-96.399141,Sulfur dioxide,Yellow
+Texas,Navarro,80,32.031934,-96.399141,Nitric oxide (NO),Yellow
+Texas,Nueces,101,27.76534,-97.434262,Sulfur dioxide,Orange
+Texas,Orange,101,30.085263,-93.761341,Nitric oxide (NO),Orange
+Texas,Orange,101,30.153675,-93.725897,Sulfur dioxide,Orange
+Texas,Potter,125,35.236736,-101.787405,Sulfur dioxide,Orange
+Texas,Smith,119,32.344027,-95.415754,Nitric oxide (NO),Orange
+Texas,Tarrant,143,32.987891,-97.477175,Nitric oxide (NO),Orange
+Texas,Tarrant,143,32.664753,-97.337917,Carbon monoxide,Orange
+Texas,Travis,122,30.354944,-97.761803,Sulfur dioxide,Orange
+Texas,Travis,122,30.354944,-97.761803,Nitric oxide (NO),Orange
+Texas,Travis,122,30.35386,-97.69166,Carbon monoxide,Orange
+Texas,Webb,112,27.507904,-99.523949,Carbon monoxide,Orange
+Texas,Wilson,36,29.1307,-98.1481,Nitric oxide (NO),Green
